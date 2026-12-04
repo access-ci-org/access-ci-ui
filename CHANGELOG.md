@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.22.3](https://github.com/access-ci-org/access-ci-ui/compare/v0.22.2...v0.22.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* bump @snf/access-qa-bot to 3.10.2 (D8-3162) ([74e2fd7](https://github.com/access-ci-org/access-ci-ui/commit/74e2fd7e29afde04c9f61418640897b71edf5af5))
+* bump @snf/access-qa-bot to 3.10.2 (D8-3162) ([1537ed7](https://github.com/access-ci-org/access-ci-ui/commit/1537ed7c02ec4bf8e21525220fb256da85fca2a4))
+
 ## [0.22.2](https://github.com/access-ci-org/access-ci-ui/compare/v0.22.1...v0.22.2) (2026-11-10)
 
 
