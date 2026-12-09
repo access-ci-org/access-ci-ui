@@ -26,6 +26,7 @@ export class QABot extends Component {
       onAnalyticsEvent,
       qaEndpoint,
       ratingEndpoint,
+      botRef,
     } = this.props;
 
     // Support environment variable if apiKey is not provided via props
@@ -46,6 +47,7 @@ export class QABot extends Component {
       <ErrorBoundary>
         <Suspense fallback={null}>
         <AsyncLoadedQABot
+          ref={botRef}
           welcome={welcome}
           isLoggedIn={loggedIn}
           open={open}

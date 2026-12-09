@@ -81,6 +81,20 @@ export interface QABotProps {
   onAnalyticsEvent?: (...args: unknown[]) => void;
   qaEndpoint?: string;
   ratingEndpoint?: string;
+  /** Receives the bot's imperative handle once it has loaded. */
+  botRef?: { current: QABotHandle | null };
+}
+
+export interface QABotHandle {
+  addMessage(message: string): void;
+  /** Opens the chat and asks a question as the user. */
+  ask(question: string): Promise<boolean>;
+}
+
+/** Returned by the qaBot() renderer. */
+export interface QABotController {
+  /** Opens the chat and asks a question as the user, once the bot has loaded. */
+  ask(question: string): Promise<boolean>;
 }
 
 export interface ResourceCatalogProps {
@@ -125,7 +139,9 @@ export declare const footerMenus: (
 export declare const header: (
   params: HeaderProps & { target: Element },
 ) => void;
-export declare const qaBot: (params: QABotProps & { target: Element }) => void;
+export declare const qaBot: (
+  params: QABotProps & { target: Element },
+) => QABotController;
 export declare const resourceCatalog: (
   params: ResourceCatalogProps & { target: Element },
 ) => void;
