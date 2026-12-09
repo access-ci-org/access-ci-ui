@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.23.0](https://github.com/access-ci-org/access-ci-ui/compare/v0.22.3...v0.23.0) (2026-12-09)
+
+
+### Features
+
+* qaBot() returns a controller with ask() (D8-3151) ([0203ef4](https://github.com/access-ci-org/access-ci-ui/commit/0203ef423b3e5dea0cf5d95891e7dab441d3c8af))
+* qaBot() returns a controller with ask() (D8-3151) ([f7c82ae](https://github.com/access-ci-org/access-ci-ui/commit/f7c82ae5d6673fbf971f2e76b9baf5620b539865))
+
 ## [0.22.3](https://github.com/access-ci-org/access-ci-ui/compare/v0.22.2...v0.22.3) (2026-12-04)
 
 
